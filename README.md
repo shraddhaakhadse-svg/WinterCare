@@ -1,80 +1,141 @@
+# ❄️ WinterCare – Smart Winter Safety Assistant
 
-# WinterCare - Smart Winter Safety Assistant
+**Stay Safe. Stay Warm. Stay Prepared.**
 
-WinterCare is a web-based application that helps people prepare for cold weather through weather updates, safety recommendations, and a winter preparation checklist.
+WinterCare is a web-based winter safety assistant designed to help people prepare for cold weather. It provides live weather updates, weather-based safety recommendations, an interactive winter preparation checklist, and cloud-storage functionality for managing important files.
 
-## Features
+## 🌟 Features
 
-- Live weather information using Open-Meteo.
-- Weather-based winter safety recommendations.
-- Interactive winter preparation checklist.
-- Checklist progress tracking.
-- FastAPI backend health monitoring.
-- Simple and user-friendly interface.
+- **Live Weather Updates:** Get current weather information for different cities using the Open-Meteo API.
+- **Smart Safety Recommendations:** Receive practical winter safety guidance based on weather conditions.
+- **Winter Preparation Checklist:** Interactive checklist to track winter preparation tasks.
+- **Progress Tracking:** Monitor checklist completion with a dynamic progress bar.
+- **Cloud File Storage:** Upload and manage files through an Amazon S3-compatible storage service.
+- **File Management:** View uploaded files and delete them when no longer needed.
+- **Backend Health Monitoring:** Check whether the FastAPI backend is running.
+- **Responsive Interface:** Clean, modern Arctic Blue design for a user-friendly experience.
 
-## Technologies Used
+## 🛠️ Technologies Used
 
-- HTML
-- CSS
+### Frontend
+- HTML5
+- CSS3
 - JavaScript
+
+### Backend
 - Python
 - FastAPI
-- Open-Meteo API
+- Uvicorn
+- Boto3
 
-## Project Structure
+### APIs and Storage
+- Open-Meteo API – Weather information
+- Amazon S3-compatible storage – File storage
+- LocalStack – Local AWS service emulation during development
+
+## 📁 Project Structure
 
 ```text
 WinterCare/
+│
 ├── backend/
 │   ├── main.py
+│   ├── s3_storage.py
 │   └── requirements.txt
+│
 ├── frontend/
 │   ├── index.html
 │   ├── style.css
 │   └── script.js
+│
 └── README.md
 ```
 
-## How to Run
+## 🚀 How to Run the Project
 
-### Frontend
-Open `frontend/index.html` in your web browser.
+### 1. Clone the Repository
 
-### Backend
+```bash
+git clone https://github.com/shraddhaakhadse-svg/WinterCare.git
+cd WinterCare
+```
 
-Open a terminal:
+### 2. Set Up the Backend
+
+Open a terminal and navigate to the backend folder:
 
 ```bash
 cd backend
+```
+
+Create a virtual environment:
+
+```bash
 python -m venv venv
 ```
 
-Activate the environment in Windows PowerShell:
+Activate it on Windows PowerShell:
 
 ```powershell
 .\venv\Scripts\Activate.ps1
 ```
 
-Install dependencies:
+Install the required packages:
 
 ```bash
 python -m pip install -r requirements.txt
 ```
 
-Start the backend:
+### 3. Start the Backend
 
 ```bash
 python -m uvicorn main:app --reload
 ```
 
-Backend API: http://127.0.0.1:8000
+Backend URL: http://127.0.0.1:8000
 
 API documentation: http://127.0.0.1:8000/docs
 
-## Weather Data
+### 4. Start LocalStack Storage
 
-Weather information is retrieved from Open-Meteo.
+For local development, start LocalStack with the LocalStack CLI:
 
-## Project Purpose
+```bash
+lstk start
+```
 
-WinterCare aims to make winter preparation easier by providing accessible weather information and practical safety guidance.
+Create the storage bucket if it does not already exist:
+
+```bash
+lstk aws s3 mb s3://wintercare-storage
+```
+
+The backend uses the local S3-compatible endpoint at:
+
+```text
+http://localhost:4566
+```
+
+### 5. Run the Frontend
+
+Open the `frontend` folder in VS Code.
+
+Use the **Live Server** extension to open `index.html` in your browser.
+
+Make sure the backend and LocalStack are running for the cloud-storage features to work.
+
+## 🌦️ Weather Data
+
+WinterCare uses the Open-Meteo API to retrieve weather information and provide useful winter safety recommendations.
+
+## ☁️ Cloud Storage
+
+The application uses Boto3 to communicate with an S3-compatible storage service.
+
+LocalStack provides a local AWS environment for development and testing. The storage integration can be configured for Amazon S3 when deploying with AWS credentials and the appropriate endpoint configuration.
+
+## 🎯 Project Purpose
+
+WinterCare aims to make winter preparation easier and more accessible by combining weather information, practical safety recommendations, preparation tracking, and file management in one application.
+
+**WinterCare – Your Smart Companion for Winter Safety.**
