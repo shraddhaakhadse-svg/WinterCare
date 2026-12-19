@@ -1,0 +1,146 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f2f8fc;
+    color: #24364b;
+}
+
+header {
+    background: #123b5d;
+    color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+.hero {
+    background: linear-gradient(120deg, #164e78, #69a9cf);
+    color: white;
+    text-align: center;
+    padding: 90px 20px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    margin-bottom: 25px;
+}
+
+button {
+    background: #ffca67;
+    color: #24364b;
+    padding: 13px 25px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.content {
+    text-align: center;
+    padding: 45px 20px;
+}
+
+.content p {
+    margin-top: 12px;
+    line-height: 1.7;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    width: 280px;
+    box-shadow: 0 3px 12px #00000012;
+    text-align: center;
+}
+
+.card p {
+    margin-top: 15px;
+    line-height: 1.5;
+}
+
+footer {
+    background: #123b5d;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+label {
+    display: inline-block;
+    margin: 10px;
+}
+
+
+.weather-search {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin: 25px auto;
+    flex-wrap: wrap;
+}
+
+.weather-search input {
+    padding: 13px;
+    width: 260px;
+    border: 1px solid #b5c9d8;
+    border-radius: 7px;
+    font-size: 16px;
+}
+
+.weather-result {
+    background: white;
+    max-width: 500px;
+    margin: 20px auto;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #00000012;
+    line-height: 2;
+}
+
+.weather-result h3 {
+    color: #164e78;
+    margin-bottom: 10px;
+}
+
+
+#safetyAdvice {
+    text-align: left;
+    max-width: 650px;
+    margin: 20px auto;
+}
+
+#safetyAdvice ul {
+    padding-left: 25px;
+    margin-top: 12px;
+}
+
+#safetyAdvice li {
+    margin-bottom: 12px;
+    line-height: 1.6;
+}

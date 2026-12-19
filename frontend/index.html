@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WinterCare - Winter Safety Assistant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h2>❄️ WinterCare</h2>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#tips">Safety Tips</a>
+            <a href="#checklist">Checklist</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <h1>Stay Safe. Stay Warm.</h1>
+        <p>Your smart winter safety assistant.</p>
+        <button onclick="showMessage()">Explore Winter Safety</button>
+    </section>
+
+    <section class="content">
+        <h2>Welcome to WinterCare!</h2>
+        <p>Prepare yourself for cold weather with useful
+        safety advice and winter recommendations.</p>
+    </section>
+
+    <section class="cards" id="tips">
+        <div class="card">
+            <h3>🌡️ Weather Safety</h3>
+            <p>Learn how to stay safe during cold weather.</p>
+        </div>
+
+        <div class="card">
+            <h3>🧥 Clothing Guide</h3>
+            <p>Discover suitable clothing for winter.</p>
+        </div>
+
+        <div class="card">
+            <h3>❤️ Health Tips</h3>
+            <p>Follow simple habits to stay healthy.</p>
+        </div>
+    </section>
+
+
+<section class="content" id="weather">
+    <h2>🌤️ Live Weather Information</h2>
+    <p>Check the current weather in your city.</p>
+
+    <div class="weather-search">
+        <input
+            type="text"
+            id="cityInput"
+            placeholder="Enter your city (e.g. Nagpur)"
+        >
+
+        <button onclick="getWeather()">Check Weather</button>
+    </div>
+
+    <div id="weatherResult" class="weather-result">
+        Enter your city to see the weather.
+    </div>
+</section>
+
+
+<section class="content" id="recommendations">
+    <h2>🛡️ Smart Safety Recommendations</h2>
+
+    <p>Get useful suggestions based on your local weather.</p>
+
+    <div id="safetyAdvice" class="weather-result">
+        Check your weather to receive safety recommendations.
+    </div>
+</section>
+
+
+    <section class="content" id="checklist">
+    <h2>Winter Preparation Checklist</h2>
+
+    <p id="progress">0 of 4 tasks completed</p>
+
+    <div class="task">
+        <label><input type="checkbox"> Keep warm clothes ready</label>
+    </div>
+
+    <div class="task">
+        <label><input type="checkbox"> Prepare an emergency kit</label>
+    </div>
+
+    <div class="task">
+        <label><input type="checkbox"> Keep drinking water</label>
+    </div>
+
+    <div class="task">
+        <label><input type="checkbox"> Check local weather alerts</label>
+    </div>
+</section>
+
+
+<section class="content" id="backend">
+    <h2>⚙️ WinterCare System Status</h2>
+
+    <p>Check whether the WinterCare server is connected.</p>
+
+    <button onclick="checkBackend()">Check Server Connection</button>
+
+    <div id="backendResult" class="weather-result">
+        Server connection not checked yet.
+    </div>
+</section>
+
+
+    <footer>
+        <p>© 2026 WinterCare | Stay Warm, Stay Safe ❄️</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
