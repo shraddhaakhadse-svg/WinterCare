@@ -1,7 +1,5 @@
 
-# WinterCare ❄️
-
-### Smart Winter Safety Assistant
+# WinterCare - Smart Winter Safety Assistant
 
 WinterCare is a web-based application that helps people prepare for cold weather through weather updates, safety recommendations, and a winter preparation checklist.
 
